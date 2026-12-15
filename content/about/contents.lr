@@ -1,0 +1,20 @@
+title: Про этот сайт
+---
+body:
+
+#### text ####
+text:
+
+## Команда
+
+Первую версию сайта написал [Вячеслав Матюхин](http://berekuk.ru/).
+
+## Технологии
+
+Этот сайт сделан с помощью CMS [Lektor](https://www.getlektor.com/).
+
+Исходный код тут: [Github repo](https://github.com/effectivealtruism-ru/website). Patches welcome :)
+
+## Как исправить что-нибудь на сайте
+
+Читайте [инструкцию](https://github.com/effectivealtruism-ru/website#Как-что-то-поправить).

@@ -1,0 +1,24 @@
+{% extends "layout.html" %}
+
+{% block title %}{{ this.title or super() }}{% endblock %}
+
+{% block body %}
+  <header class="page-author">{{ this.author }}</header>
+  <header class="page-title">{{ this.title }}</header>
+
+  {{ this.body }}
+
+  <div class="translated-source">
+    Оригинал: <a href="{{ this.source }}">{{ this.source }}</a>
+  </div>
+
+  {% if this.translation_author %}
+    <div class="translation-author">
+      Автор перевода: {{ this.translation_author }}
+      {% if this.translation_author_vk_url %}
+        <a class="translation-author-vk" title="VK"
+           href="{{ this.translation_author_vk_url }}"></a>
+      {% endif %}
+    </div>
+  {% endif %}
+{% endblock %}

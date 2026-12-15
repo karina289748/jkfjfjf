@@ -1,0 +1,7 @@
+[project]
+name = effectivealtruism.ru
+locale = ru_RU
+
+[servers.ghpages]
+name = Production
+target = ghpages://effectivealtruism-ru/website?cname=effectivealtruism.ru
